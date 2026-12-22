@@ -1,82 +1,24 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset='utf-8'>
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    <meta name="viewport" content="width=640">
-
-    <link rel="stylesheet" href="stylesheets/core.css" media="screen">
-    <link rel="stylesheet" href="stylesheets/mobile.css" media="handheld, only screen and (max-device-width:640px)">
-    <link rel="stylesheet" href="stylesheets/github-light.css">
-
-    <script src="https://code.jquery.com/jquery-3.1.0.min.js"   integrity="sha256-cCueBR6CsyA4/9szpPfrX3s49M9vUU5BgtiJj06wt/s="   crossorigin="anonymous"></script>
-    <!-- <script type="text/javascript" src="javascripts/modernizr.js"></script> -->
-    <!-- <script type="text/javascript" src="javascripts/headsmart.min.js"></script> -->
-    <!-- <script type="text/javascript" src="javascripts/main.js"></script> -->
-    <!-- <script type="text/javascript"> //This script runs a function such that all of the code inside of main_content executes only once the page has finished loading
-      $(document).ready(function () {
-        $('#main_content').headsmart()
-      })
-    </script> -->
-    <title>randomQuoteMachine by Sliqric7053</title>
-  </head>
-
-  <body>
-    <a id="forkme_banner" href="https://github.com/Sliqric7053/randomQuoteMachine" target="_blank">View on GitHub</a>
-    <div class="shell">
-
-      <header>
-        <span class="ribbon-outer">
-          <span class="ribbon-inner">
-            <h1>Random Quote Machine</h1>
-            <h2>A Free Code Camp Project</h2>
-          </span>
-          <span class="left-tail"></span>
-          <span class="right-tail"></span>
-        </span>
-      </header>
-
-      <section id="downloads">
-        <span class="inner">
-          <a href="https://github.com/Sliqric7053/randomQuoteMachine/zipball/master" target="_blank" class="zip"><em>download</em> .ZIP</a><a href="https://github.com/Sliqric7053/randomQuoteMachine/tarball/master" target="_blank" class="tgz"><em>download</em> .TGZ</a>
-        </span>
-      </section>
-
-
-      <span class="banner-fix"></span>
-
-
-      <section id="main_content">
-          <h3><a id="welcome-to-github-pages" class="anchor" href="#welcome-to-github-pages" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a></h3>
-
-          <p id="intro">This Random Quote Machine spits out some of my favorite Quotes from noticeable individuals who have contributed to making the web beautiful.. Not!</p>
-
-          <form id="form-container" class="form-container">
-              <button id="generate-btn">Generate Quote</button>
-          </form>
-
-          <div class="quote-div">
-            <br>
-              <h5 id="quote-area"></h5>
-          </div>
-
-          <h3>
-      </section>
-
-      <footer>
-        <span class="ribbon-outer">
-          <span class="ribbon-inner">
-            <p>this project by <a href="https://github.com/Sliqric7053" target="_blank">Sliqric7053</a> can be found on <a href="https://github.com/Sliqric7053/randomQuoteMachine">GitHub</a></p>
-          </span>
-          <span class="left-tail"></span>
-          <span class="right-tail"></span>
-        </span>
-        <p>Generated with <a href="https://pages.github.com" target="_blank">GitHub Pages</a> using Merlot</p>
-        <span class="octocat"></span>
-      </footer>
-      </div>
-
-      <script type="text/javascript" src="javascripts/main.js"></script>
-
-    </body>
-  </html>
+<!doctype html>
+<html lang="en" data-app="quote">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Quote Machine</title>
+  <meta name="description" content="An instant dose of offbeat humor.">
+  <link rel="stylesheet" href="suite.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body class="suite">
+  <main class="suite-shell app-shell">
+    <header class="app-top"><a class="wordmark" href="./"><span class="mark" aria-hidden="true">◈</span>Quote Machine</a><span class="edition">SMALL TOOLS / 03</span></header>
+    <section class="app-hero"><span class="kicker">03 / THE QUICK RESET</span><h1>Find a little<br><em>levity.</em></h1><p>Pull a fresh Chuck Norris joke when your day needs a reset.</p><div class="orb" aria-hidden="true"><i></i><i></i><i></i><b>✦</b></div></section>
+    <div class="app-grid"><section class="suite-panel app-card app-work"><div class="section-top"><div><span class="kicker">THE RANDOMIZER</span><h2>One more line</h2></div><span class="counter">CHUCK NORRIS API</span></div>
+<form id="form-container"><button class="btn primary" id="generate-btn" type="submit">Generate quote</button></form><blockquote id="quote-area" class="quote-area">Your next joke will appear here.</blockquote></section><aside class="suite-panel app-card app-side"><span class="kicker"><span aria-hidden="true">✦</span> OPTIONAL · ON-DEVICE</span><h2>What makes it funny?</h2><p>Ask your browser to unpack the twist in the current joke. The reflection is separate from the source.</p><p id="ai-status" class="suite-status ai-status" role="status">Checking browser capability…</p><button class="btn secondary" id="ai-run" type="button" disabled>Explain the joke</button><button class="btn secondary" id="ai-cancel" type="button" hidden>Cancel</button><div id="ai-results" class="ai-results"></div></aside></div>
+    <footer class="app-footer"><span>Quote Machine</span><span>Manual tools always work without AI.</span></footer>
+  </main>
+  <script defer src="javascripts/main.js"></script>
+  <script defer src="local-ai.js"></script>
+  <script defer src="app-ai.js"></script>
+</body>
+</html>
